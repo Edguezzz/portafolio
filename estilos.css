@@ -1,0 +1,102 @@
+body{
+      background: pink;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 50px 0 auto;
+}
+
+.contenedor{
+
+      background-color: white;
+      padding: 40px;
+      text-align: center;
+      margin: 0 auto;
+      width: 800px;
+      height: 800px;
+}
+
+.foto{
+
+      width: 150px;
+      height: 150px;
+      background-color: purple;
+      border-radius: 50%;
+      margin: 0 auto;
+      overflow: hidden;
+      justify-content: center;
+      align-items: center;
+}
+
+.nombre{
+
+      font-size: 30px;
+      margin-top: 10px;
+}
+
+.user{
+
+      color: gray;
+      margin-bottom: 20px;
+}
+
+.logos{
+
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 30px;
+}
+
+.logo{
+
+      width: 30px;
+      height: 30px;
+      background-color: grey;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+}
+
+
+.logo i.fa-instagram:hover{ 
+
+      color: #E1306C;
+      transition: color 0.3s ease; 
+ } 
+.logo i.fa-spotify:hover{
+
+ color: #1DB954; 
+ transition: color 0.3s ease; 
+}   
+.logo i.fa-snapchat:hover{ 
+
+      color: #FFFC00;
+      transition: color 0.3s ease; 
+
+}  
+.logo i.fa-facebook:hover{ 
+
+      color: #1877F2;
+      transition: color 0.3s ease; 
+} 
+
+.foto img{
+
+      width: 100%;
+      border-radius: 100%;
+      object-fit: cover;
+      object-position: center top;
+      height: 100%;
+}
+
+.practicas button{
+
+      background-color: grey;
+      color: gray;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 16px;
+}
+

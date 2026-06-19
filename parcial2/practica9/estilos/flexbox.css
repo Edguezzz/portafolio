@@ -1,0 +1,25 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: sandybrown;
+	font-family: calibri;
+	text-align: center;
+}
+
+.padre .hijo{
+	width: 300px;
+	height: 150px;
+	background: white;
+	border: 5px solid black;
+	margin: 20px;
+}
+
+.padre{
+	display: flex;
+	flex-direction: row;
+    flex-wrap: wrap;
+}
